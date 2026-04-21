@@ -55,9 +55,19 @@ Everything lives inside one IIFE. Sections are separated by `// ===` banners in 
 
 ## Git workflow
 
-Commit directly to `master` and push to `https://github.com/jawadtams-pixel/ClaudeCodeTest`. Write concise imperative commit messages (`Add X`, `Fix Y`, `Tune Z`). After every meaningful change:
+**Commit and push after every meaningful unit of work** — a new feature, a bug fix, a tuning pass, a new game. Never leave work uncommitted at the end of a session. The goal is that the GitHub remote always reflects the current state of the project so nothing is ever lost.
+
+- Commit directly to `master` and push to `https://github.com/jawadtams-pixel/ClaudeCodeTest`.
+- Write concise imperative commit messages (`Add X`, `Fix Y`, `Tune Z`). One line is enough for small changes; add a short body if the change needs context.
+- Stage specific files rather than `git add .` to avoid accidentally committing noise.
+
 ```
 git add <files>
 git commit -m "..."
 git push
 ```
+
+**When to commit during a task:**
+- After completing each discrete feature or fix — don't batch unrelated changes into one commit.
+- Before making a risky or experimental change — commit the clean state first so there is an easy rollback point.
+- At the end of every conversation turn where code was changed.
